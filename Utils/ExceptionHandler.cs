@@ -3,7 +3,7 @@
 namespace OOP_Laba7.Utils
 {
     /// <summary>
-    /// Класс для вывода сообщений об ошибках через нативное окно Windows (P/Invoke).
+    /// Класс для вывода сообщений об ошибках через нативное окно Windows 
     /// </summary>
     public static class ExceptionHandler
     {

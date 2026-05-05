@@ -22,6 +22,7 @@ namespace OOP_Laba7.Forms
             RefreshGrid();
         }
 
+
         /// <summary>
         /// Обновляет отображение данных в DataGridView, получая актуальный список домов через контроллер.
         /// </summary>

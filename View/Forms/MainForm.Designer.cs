@@ -31,48 +31,67 @@
             ((System.ComponentModel.ISupportInitialize)dataGridViewHouses).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDownKey).BeginInit();
             SuspendLayout();
-
+            // 
             // dataGridViewHouses
+            // 
             dataGridViewHouses.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridViewHouses.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridViewHouses.Location = new Point(12, 15);
+            dataGridViewHouses.Name = "dataGridViewHouses";
+            dataGridViewHouses.ReadOnly = true;
+            dataGridViewHouses.RowHeadersWidth = 51;
             dataGridViewHouses.Size = new Size(969, 372);
             dataGridViewHouses.TabIndex = 0;
-            dataGridViewHouses.ReadOnly = true;
-
+            // 
             // numericUpDownKey
+            // 
             numericUpDownKey.Location = new Point(65, 425);
-            numericUpDownKey.Maximum = 1000000;
-            numericUpDownKey.Size = new Size(60, 23);
+            numericUpDownKey.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
+            numericUpDownKey.Name = "numericUpDownKey";
+            numericUpDownKey.Size = new Size(60, 27);
             numericUpDownKey.TabIndex = 1;
-
-            // lblKey
-            lblKey.AutoSize = true;
-            lblKey.Location = new Point(12, 427);
-            lblKey.Text = "Ключ";
-
+            // 
             // btnAdd
+            // 
             btnAdd.Location = new Point(150, 410);
+            btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(150, 50);
+            btnAdd.TabIndex = 2;
             btnAdd.Text = "Добавить по ключу";
             btnAdd.UseVisualStyleBackColor = true;
             btnAdd.Click += btnAdd_Click;
-
+            // 
             // btnDelete
+            // 
             btnDelete.Location = new Point(330, 410);
+            btnDelete.Name = "btnDelete";
             btnDelete.Size = new Size(120, 50);
+            btnDelete.TabIndex = 1;
             btnDelete.Text = "Удалить по ключу";
             btnDelete.UseVisualStyleBackColor = true;
             btnDelete.Click += btnDelete_Click;
-
+            // 
             // btnEdit
+            // 
             btnEdit.Location = new Point(480, 410);
+            btnEdit.Name = "btnEdit";
             btnEdit.Size = new Size(120, 50);
+            btnEdit.TabIndex = 0;
             btnEdit.Text = "Редактировать по ключу";
             btnEdit.UseVisualStyleBackColor = true;
             btnEdit.Click += btnEdit_Click;
-
+            // 
+            // lblKey
+            // 
+            lblKey.AutoSize = true;
+            lblKey.Location = new Point(12, 427);
+            lblKey.Name = "lblKey";
+            lblKey.Size = new Size(46, 20);
+            lblKey.TabIndex = 3;
+            lblKey.Text = "Ключ";
+            // 
             // MainForm
+            // 
             ClientSize = new Size(1042, 505);
             Controls.Add(btnEdit);
             Controls.Add(btnDelete);
@@ -80,7 +99,8 @@
             Controls.Add(lblKey);
             Controls.Add(numericUpDownKey);
             Controls.Add(dataGridViewHouses);
-            Text = "Управление домами (MVC)";
+            Name = "MainForm";
+            Text = "Управление домами ";
             ((System.ComponentModel.ISupportInitialize)dataGridViewHouses).EndInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDownKey).EndInit();
             ResumeLayout(false);

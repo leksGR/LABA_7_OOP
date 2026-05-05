@@ -3,11 +3,11 @@
 namespace OOP_Laba7.Repository
 {
     /// <summary>
-    /// Интерфейс репозитория для хранения домов (ключ – целое число).
+    /// Интерфейс репозитория для хранения домов.
     /// </summary>
     public interface IHouseRepository
     {
-        /// <summary>Возвращает все дома в виде словаря (ключ → дом).</summary>
+        /// <summary>Возвращает все дома в виде словаря.</summary>
         Dictionary<int, House> GetAll();
 
         /// <summary>Возвращает дом по ключу или null, если не найден.</summary>

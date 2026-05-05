@@ -3,7 +3,7 @@
 namespace OOP_Laba7.Repository
 {
     /// <summary>
-    /// Реализация репозитория на основе Dictionary&lt;int, House&gt;.
+    /// Реализация репозитория на основе Dictionary;.
     /// </summary>
     public class HouseRepository : IHouseRepository
     {
@@ -26,13 +26,10 @@ namespace OOP_Laba7.Repository
             _houses = new Dictionary<int, House>(initialData);
         }
 
-        /// <inheritdoc />
         public Dictionary<int, House> GetAll() => _houses;
 
-        /// <inheritdoc />
         public House? GetByKey(int key) => _houses.TryGetValue(key, out var house) ? house : null;
 
-        /// <inheritdoc />
         public void Add(int key, House house)
         {
             if (_houses.ContainsKey(key))
@@ -41,7 +38,6 @@ namespace OOP_Laba7.Repository
             _houses.Add(key, house);
         }
 
-        /// <inheritdoc />
         public void Update(int key, House house)
         {
             if (!_houses.ContainsKey(key))
@@ -50,7 +46,6 @@ namespace OOP_Laba7.Repository
             _houses[key] = house;
         }
 
-        /// <inheritdoc />
         public void Delete(int key)
         {
             if (!_houses.ContainsKey(key))
@@ -58,7 +53,6 @@ namespace OOP_Laba7.Repository
             _houses.Remove(key);
         }
 
-        /// <inheritdoc />
         public bool ContainsKey(int key) => _houses.ContainsKey(key);
     }
 }

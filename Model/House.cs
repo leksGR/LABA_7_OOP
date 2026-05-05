@@ -1,7 +1,7 @@
 ﻿namespace OOP_Laba7.Model
 {
     /// <summary>
-    /// Модель предметной области – дом (объект недвижимости).
+    /// Модель предметной области – дом.
     /// </summary>
     public class House
     {
